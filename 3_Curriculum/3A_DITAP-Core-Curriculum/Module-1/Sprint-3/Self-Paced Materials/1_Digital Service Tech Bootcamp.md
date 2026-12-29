@@ -826,6 +826,18 @@ Use these optional resources to deepen your market research, understand the true
   * Weighted Project Contribution Records: Uses official project credit systems (such as Drupal.org's organizational credit history) rather than self-reported vendor marketing.
 
 
+### Optional Hands-On Lab: GitHub Contribution Lab Walkthrough
+
+Want to see how Sprint 0 repository control and automated quality gates actually look in practice?
+
+* **Optional** • **20–30 mins** • **No coding or software installation required**
+
+
+This optional hands-on lab lets you step directly into a modern software delivery workflow to see firsthand how contractors actually submit and verify work. Using a free [GitHub](https://github.com) account and a low-stakes sandbox repository, you will create an isolated feature branch, commit a documented change, and submit a Pull Request (PR) to watch automated CI/CD quality gates scan the code in real time.
+
+This optional extension is completely ungraded and self-paced—designed to give you firsthand familiarity with the tools your technical teams and vendors use every day.
+
+> 👉 **Download:** [Optional GitHub Contribution Lab Guide (.docx)](https://github.com/usds/ditap-curriculum-update/raw/refs/heads/kristenjernigan-opensource-updates/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Optional%20Hands-On%20Extension%20-%20GitHub%20Contribution%20Lab.docx) 
 
 
 
