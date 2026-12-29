@@ -473,98 +473,358 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 
 ## Digital service tech topic: Open source software
 
-### Understanding open source software
+### What is Open Source Software?
+ Free and Open Source Software (FOSS) is software distributed under licenses that grant users the legal rights to run, study, modify, and redistribute the code for any purpose. Rather than relying on closed, proprietary 'black boxes,' modern government systems are heavily assembled from open-source components. In federal acquisitions, adopting open source shifts the government's role from purchasing static software licenses to contracting for delivery, customization, and ongoing stewardship services.
 
-Open source software (OSS) is a type of software whose source code is legally available for anyone to view, modify, and distribute. This means users can see how the software works and make changes to their copy of it. To ensure the software remains open, its use and distribution are governed by various open source licenses. These licenses (MIT, BSD, GPL, AGPL, etc.) often define how the updated code must be shared with others, typically requiring that it also be made freely available. A community of developers maintains and improves OSS using collaborative tools to manage changes and address issues like bugs and feature requests. Today, OSS is fundamental to almost all modern digital services, providing benefits like cost reduction, increased innovation, and enhanced security.
+ **The Four Defining Software Freedoms:**
+ 1. Run: The freedom to execute the program for any purpose.
+ 2. Study: The freedom to inspect how the program works and adapt it to agency needs.
+ 3. Modify: The freedom to improve the software and fix defects directly.
+ 4. Redistribute: The freedom to share copies, including modifications, so others benefit.
+ Note: Both permissive licenses (e.g., MIT, Apache 2.0) and copyleft licenses (e.g., GPL) are valid open-source licenses.
 
-Procurement officers need to understand how OSS fits within federal procurement regulations, how to evaluate its viability, and how to structure solicitations to make the best use of OSS. Government security increasingly requires a Software Bill of Materials (SBOM), which is a comprehensive list of all the software components, dependencies, and metadata associated with an application. For both open source and proprietary tools it is a key building block in software security and supply chain risk management. 
 
-### Open source software is used everywhere
 
-If you’ve used the internet, you’ve used OSS. It has become an essential part of modern digital services, with its uses and influence growing rapidly. In fact, the vast majority of commercial codebases [contain open source](https://www.blackduck.com/content/dam/black-duck/en-us/reports/rep-ossra.pdf), and four out of five Fortune 500 companies use OSS for mission-critical functions. A more practical example is that an open source project called [Curl that runs in the world’s top 47 car brands](https://ostechnix.com/curl-runs-in-top-car-brands/). This widespread adoption is projected to continue its high growth rate for the foreseeable future.
+### Key Conceptual Distinctions for Federal Buyers
+- **FOSS:** Software distributed with legal rights and licensing freedoms (run, study, modify, share). Governs code reuse, licensing obligations, and FAR Part 27 data-rights considerations.
+  
+- **Digital Public Goods (DPGs):** Open-source software, data, AI models, standards, or content vetted against public-benefit, privacy, and 'do no harm' standards. Buyer Caution: DPG recognition does not prove a tool is secure, performant, or compliant with your agency's specific mission requirements.
+  
+- **Digital Public Infrastructure (DPI):** Foundational societal digital rails (e.g., digital identity, instant payments, secure data exchange) supported by governance, operating institutions, and policy frameworks.
 
-### Examples of open source in action
 
-Many of the technologies you interact with daily are built on OSS. 
 
-* The Android operating system, which powers billions of mobile devices, is open source. Its operating system is based on a modified version of the Linux kernel.  
-* Streaming services like Netflix rely on open source technologies to deliver content efficiently. Netflix streams over 170 million gigabytes of data every day using FreeBSD. This includes the majority of the web-based technology used to interact with their site and the databases where they store data.  
-* The Linux operating system is the foundation for countless servers, supercomputers, and embedded devices around the world. First released as an open source product 30 years ago, it’s the basis of Android OS, Apple iOS, and macOS. It’s also used in security cameras, smartwatches and voice assistants like Alexa. 
+### Common Procurement Misconceptions
+| Myth | Reality |
+| :--- | :--- |
+| **Myth 1:** Publicly visible code is automatically open source. | Without an explicit OSI- or FSF-approved license, default copyright applies; the government has zero legal reuse rights. |
+| **Myth 2:** Open source software has zero lifecycle cost. | While FOSS eliminates upfront software license fees, agencies must explicitly budget for hosting, custom integration, security monitoring, accessibility compliance, and skilled engineering support. |
+| **Myth 3:** Open source is inherently less secure than proprietary software. | Code transparency allows independent researchers and government teams to inspect code and audit dependencies directly rather than relying on unverified vendor claims. |
+| **Myth 4:** The SHARE IT Act mandates universal public release. | The SHARE IT Act (P.L. 118-187) requires government-wide code sharing and reuse, which is fully satisfied via internal inter-agency repositories, and includes statutory exemptions for sensitive systems. |
 
-**GitHub**
 
-GitHub is a key player in the open source ecosystem, serving as the world's largest repository for software development. It's more than just a place to store code; it's a collaborative platform for version control, bug tracking, managing feature requests, and creating documentation. The reach of GitHub is immense, with users spanning from individual developers to major organizations. Its user base includes 67 national governments, [164 US federal agencies](https://government.github.com/community/), 52 US state and territory governments, almost [20,000 USA businesses](https://theirstack.com/en/technology/github/us) and over [25 million software developers in the USA alone](https://innovationgraph.github.com/global-metrics/developers), highlighting just how integral open source has become to both public and private sectors. In 2018, GitHub was purchased by Microsoft for $7.5 billion, and has continued to define what is expected in modern software development. 
+### Connecting to the Acquisition Lifecycle
+Federal buyers do not simply acquire code—they acquire the capability to operate, improve, and sustain a public service over time. 
 
-### Why open source software matters in federal procurement
+**In our live class session, Open Source in Practice: Making Evidence-based Acquisition Decisions, you will evaluate competing vendor proposals using The Digital Public Services Firm Readiness Model v0.6, probe delivery risks and lock-in traps during competitive negotiations, and structure enforceable solicitations under FAR Part 27 to protect government code ownership from Day 1.**
 
-OSS is used in nearly every modern government digital service and is a significant factor in federal procurement because it offers a wide range of benefits that are distinct from traditional proprietary software. If acquisition professionals understand how to evaluate and procure it responsibly, OSS can reduce costs, increase innovation, and support long-term vendor independence.
+### Open Source in Practice 
 
-### Federal laws and policies
+**Foundations and Principles (pre-session preparation)**
 
-Federal agencies operate under specific guidelines that support the use of OSS. The [Federal Acquisition Regulation (FAR)](https://www.acquisition.gov/) gives agencies a procurement advantage by classifying OSS as commercial off-the-shelf (COTS) software, which allows agencies to buy, adopt, or integrate OSS without lengthy procurement processes. This framework is further supported by the [Federal Source Code Policy (OMB M-16-21)](https://digital.gov/resources/requirements-for-achieving-efficiency-transparency-and-innovation-through-reusable-and-open-source-software/), which encourages agencies to reuse existing custom-developed code and release new custom code as OSS.
+Estimated Completion Time: 15–20 Minutes \| Prerequisite for Live Virtual Session
 
-Building on these policies, the [SHARE IT Act (Public Law 118-187)](https://dsacms.github.io/share-it-act-lp/) mandates that agencies share their custom-developed source code with each other. This legislation is a key part of a broader effort to reduce redundant development and procurement costs across the government. Together, these laws and policies create a clear and supportive environment for federal agencies to leverage the benefits of OSS.
+#### The Core Freedoms & Licensing Mechanics
 
-### Security of open source software 
+Free and Open Source Software (FOSS) is defined by legal rights granted through copyright licenses approved by the Open Source Initiative (OSI) or Free Software Foundation (FSF). Licenses generally fall into two categories:
 
-All software, including OSS, faces increasing security risks due to advances in hacking tools and techniques. However, open source often has a distinct advantage: a robust community of developers dedicated to its security. Unlike proprietary software, where security audits are limited to a single company's internal team, OSS code can be inspected and tested by anyone. This collaborative approach allows for vulnerabilities to be identified and fixed much more rapidly than legacy approaches, often within days of discovery.
+* **Permissive Licenses** (MIT, BSD-3, Apache 2.0, CC0): Grant broad rights to inspect, modify, and redistribute code with minimal downstream conditions (e.g., retaining copyright notices).  
+* **Copyleft Licenses** (GPL, LGPL): Grant the same core freedoms, but attach reciprocal conditions requiring that redistributed modifications remain available under the same licensing terms.
 
-#### Mitigating security risks
+**Contracting Takeaway:**
 
-Properly maintained OSS is just as secure as, and often more secure than, its proprietary counterparts. If it were less secure, organizations wouldn't be able to tolerate the risk, and it wouldn't be able to compete in the market. Securing OSS involves following the **same best practices as securing proprietary software**. This includes:
+Both permissive and copyleft licenses are legitimate FOSS licenses. Understanding this distinction is essential when determining whether contractor customizations will be combined with proprietary agency systems or released back to the public commons.
 
-* Adhering to standards for protecting confidentiality, integrity and availability  
-* Data remains encrypted at rest and in transit in accordance with its designated classification  
-* Using standard user authentication tools to control access  
-* Applying regular updates, especially for critical vulnerabilities  
-* Periodically auditing activity within the application
+**The Delivery Bridge & The Readiness Model Quad:**  
 
-### Government initiatives 
+When procuring digital services built on open technologies, the government rarely interfaces with decentralized open-source developer communities directly. Instead, a delivery team (either an external contractor or an internal agency digital unit) acts as a bridge connecting public mission needs, agency accountability, and upstream software ecosystems.
 
-The U.S. government is actively involved in strengthening the security of OSS. Several federal agencies contribute to the [Open Source Security Foundation](https://openssf.org/), a collaborative effort to improve security for both open source and private developers. As an example, the Department of Defense’s [Platform One](https://p1.dso.mil/) is heavily leveraging open source to improve security and overcome common barriers. Their [Iron Bank](https://p1.dso.mil/ironbank) project distributes pre-configured, containerized versions of OSS which speeds up the process of getting the required [Authorization to Operate (ATO)](https://csrc.nist.gov/glossary/term/authorization_to_operate). This process ensures that no new vulnerabilities are introduced when the software is reused. These are just a few of the many government-led initiatives which enhance overall security and reduce costs through the use of open source software.
+#### The Digital Public Services Firm Readiness Model 
 
-### The cost of "free" open source software
+To evaluate whether a delivery firm possesses the operational discipline to steward public technology, we utilize **The Digital Public Services Firm Readiness Model v0.6.**
 
-While the initial cost of OSS is often free, its implementation and maintenance are not. When OSS is acquired, the software itself is without charge, but the associated services carry a cost. This model shifts the financial burden from licensing fees to expenses for support and development. These costs are market-driven and can include customization, ongoing monitoring, hosting, support, training, and updates.
+> Framework Disclaimer: The Readiness Model v0.6 is a working educational framework for examining delivery practices and evidence. Its readiness levels are not federal vendor ratings or compliance scores. Contracting officers must tailor requirements and evaluation factors to specific acquisitions under applicable FAR authorities. 
 
-### Avoiding vendor lock-in
 
-Vendor lock-in is a risk with any software, but with OSS it is considerably reduced. Vendors should be motivated to provide better value for the client, without making clients dependent on their specific offerings. It is critical that government agencies retain control of their data and ensure it remains portable to other platforms, if necessary. If a project is using OSS, it should be straightforward to move data to a new host and continue using the software. It is always wise to keep a list of alternate vendors and their services, even simply to be aware of changes in the market. It also ensures you have a clear plan for migration if the need arises.
+ 
 
-### How to procure open source software
+**The Four Core Delivery Anchor Attributes (Network & Ecosystem Dimension):**  
+In this section, we examine four specific delivery attributes from the model's Network & Ecosystem dimension:
 
-Navigating federal procurement with OSS requires a clear understanding of its unique characteristics and how they fit within the acquisition lifecycle. Using OSS should be considered early, before a decision is made about what software criteria to solicit for.
+1. **Bi-directional Capability:** Does the firm maintain documented, auditable workflows for safely assessing inbound open-source components (security scanning, vulnerability CVEs, license compatibility, and SBOM ingestion) and sanitizing outbound code contributions (IP clearance, sensitive data stripping, and coordinated vulnerability disclosure)?  
+2. **Federated:** Does the firm operate effectively in shared, multi-vendor environments without control-seeking behavior? Do they actively participate in shared backlogs, open agile ceremonies, visible Architecture Decision Records (ADRs), and measure collective delivery velocity rather than isolated contract story points?  
+3. **Upstream:** Does the firm submit bug fixes, security patches, and core improvements back to the original public project, or do they maintain a private, diverging fork that imposes long-term maintenance debt on the agency?  
+4. **Exit-Ready:** Does the firm maintain continuously tested deployment scripts, container automation, architecture documentation, and data-export protocols so another contractor or government team can assume operations within 90 days without service disruption?
 
-The first step is to thoroughly understand the specific need the procurement is trying to meet and the goals the solution must achieve. This involves a comprehensive analysis of costs and available features. Due diligence is crucial, including a comparison of OSS solutions with proprietary offerings and seeking advice from other agencies that have successfully adopted open source.
+#### Key Terminology Glossary 
 
-| Phase | Procurement Considerations |
-| ----- | ----- |
-| **Market Research** | Explore OSS solutions and evaluate the health of their communities and licensing models. |
-| **Solicitation** | Avoid overly prescriptive requirements that might exclude OSS. Instead, allow for OSS solutions where viable and include specific evaluation criteria to assess their sustainability and support model. |
-| **Proposal Review** | Check the vendor's implementation plan to ensure that all software licenses are compatible with your agency's needs. Confirm they contribute to the open-source community and are not simply users. |
-| **Post-Award Oversight** | Continuously track software maintenance and compliance. If a product with an OSS license was selected, ensure that the software will remain OSS beyond the length of the contract. |
+This glossary establishes the foundational vocabulary needed to navigate open-source evaluations, contract data-rights clauses, and multi-vendor delivery architectures.
 
-#### Do your due diligence
 
-Make sure you’re asking the right questions and learning about the OSS solution.
+| Term | Definition | Acquisition Context |
+| :--- | :--- | :--- |
+| **1\. FOSS vs. OSS** (Free and Open Source Software vs. Open Source Software) | FOSS refers to software distributed under licenses that grant users the legal rights to inspect, run, modify, and redistribute the code. "Free" refers to software freedoms and legal liberties, not a zero price. OSS generally emphasizes open, collaborative development practices and transparent workflows. | The terms are frequently used interchangeably across federal policy, but legal rights in government systems derive strictly from the terms of the copyright license—whether permissive (such as MIT or Apache 2.0) or copyleft (such as GPL)—not from whether the code is publicly viewable on the internet. |
+| **2\. Upstream vs. Downstream** | "Upstream" refers to the original public project repository where primary core development and shared community maintenance occur. "Downstream" refers to customized, local agency implementations or derivative applications that incorporate the upstream software. | Requiring delivery contractors to submit bug fixes, security patches, and generic enhancements back upstream ensures the broader community maintains the code over time, eliminating the long-term agency cost of maintaining an isolated, custom version. |
+| **3\. Repository** | A centralized, version-controlled storage location (typically hosted on platforms like GitHub or GitLab) containing source code, commit history, configuration scripts, documentation, and issue-tracking records. | The repository serves as an auditable record of system provenance and team conduct. In federal contracts, solicitations should mandate that all custom-developed software be hosted in version-controlled repositories owned and controlled by the government, rather than stored in private vendor systems. |
+| **4\. Fork** | An independent copy of a codebase taken from an existing project. A public/collaborative fork is created to develop features or test changes before contributing them back upstream. A divergent/private fork is created when an organization isolates a copy of the code and stops synchronizing with the parent project. | A vendor that maintains a permanent, diverging private fork cuts the agency off from upstream security patches, creating severe technical debt and vendor lock-in. |
+| **5\. Maintainer** | The individuals, steering committees, or foundation members who hold direct administrative and commit authority over a software repository, responsible for setting project roadmaps, reviewing pull requests, and merging changes. | Open-source maintainers are not commercial software vendors bound by service-level agreements (SLAs). Government solicitations cannot demand that upstream maintainers accept contractor pull requests; contracts must instead evaluate vendor stewardship by measuring appropriate submission, maintainer coordination, and documented disposition. |
+| **6\. Contributor / Contribution** | Any individual or organization that participates in the evolution of an open-source project. Contributions extend far beyond writing lines of code to include documentation, issue triage, accessibility audits, security testing, and coordinated vulnerability disclosure. | When conducting market research, buyers should look for evidence of active vendor engagement in relevant components of a project to distinguish active "Makers" from passive consumers. |
+| **7\. Digital Public Goods (DPGs)** | Open-source software, open data, open AI models, open standards, and open content vetted against the Digital Public Goods Standard for public-benefit goals, open licensing, privacy protection, and "do no harm" criteria. | Buyer Caution: Recognition on a DPG registry does not prove that a tool is secure, FedRAMP-compliant, or suitable for an agency’s specific mission requirements. Independent verification and supply-chain risk assessments remain mandatory. |
+| **8\. Digital Public Infrastructure (DPI)** | Foundational, population-scale digital rails—such as digital identity frameworks, instant payment switches, and secure data-exchange protocols—supported by public governance, legal frameworks, and operating institutions. | DPGs and FOSS frequently serve as reusable open-source building blocks for DPI, but DPI encompasses the overarching societal rules, operating institutions, and governance arrangements. |
+| **9\. Software Bill of Materials (SBOM)** | A formal, machine-readable inventory documenting the supply-chain components, third-party libraries, and hierarchical dependencies embedded within an application. | Mandatory federal policy (Executive Order 14028, OMB M-22-18, and CISA guidance) requires contractors to deliver updated SBOMs as standard release artifacts to enable continuous vulnerability monitoring and rapid incident response (e.g., addressing zero-day risks like Log4Shell). |
+| **10\. Government Reuse Rights** (FAR Part 27 vs. FOSS Release) | The legal authority of the federal government to use, modify, reproduce, and share software across agencies. | Under FAR 27.404-1 and Clause 52.227-14, the government secures Unlimited Rights in custom software first produced under a federal contract. Under the SHARE IT Act (P.L. 118-187) and OMB M-16-21, agencies are mandated to share custom source code for government-wide reuse, which can be satisfied via private, inter-agency repositories. Government-wide reuse is distinct from public open-source release, which requires agency legal/security review, license attachment, and public repository publication. |
 
-* Compare a proprietary product with an Open Source option.   
-* Consult the advice of others who have pivoted to Open Source.  
-* Carefully vet requirements before selecting a solution.   
-* Don’t forget about migration costs.  
-* Include compliance as a recurring cost.
-* Consider independently sponsoring open source projects used.
+#### Pre-Session Check-In: Test Your Acquisition Instincts
 
-### Resources and tools
+A quick 5-minute pulse check before our live session — no grades, no pressure!
 
-| Resource | Purpose |
-| ----- | ----- |
-| [CHAOSS Community](https://chaoss.community/) | Organizations with open source program offices exploring improved open source governance practices. |
-| [Digital Public Goods Registry](https://www.digitalpublicgoods.net/registry) | Registry of digital solutions recognized as a Digital Public Good (DPG). DPG are a list of pre-approved software applications which have been vetted to ensure they meet generic government needs. |
-| [How to Write an RFP for Open Source Solutions](https://www.drupal.org/association/blog/how-to-write-an-rfp-for-open-source-solutions-featuring-drupal-certified-partners) | A guide for crafting a Drupal RFP that prioritizes OSS contributions. |
-| [Open Source Initiative Licenses](https://opensource.org/licenses) | Licenses that comply with the Open Source Definition, meaning they allow software to be freely used, modified, and shared. |
-| [Open Source Procurement Checklist](https://github.com/usds/ditap-curriculum-update/blob/95198b65bbf6cd698ad649f590d7d8f287635bba/3_Curriculum/3B_DITAP-Core-Curriculum/Module-1/Module-1-Media/open_source_procurement_checklist.md) | A guide to help procurement officers evaluate OSS solutions during digital government acquisitions. |
-| [Open Source Procurement FAQ](https://github.com/usds/ditap-curriculum-update/blob/95198b65bbf6cd698ad649f590d7d8f287635bba/3_Curriculum/3B_DITAP-Core-Curriculum/Module-1/Module-1-Media/open_source_procurement_faq.md) | FAQ addressing common concerns procurement officers may encounter when evaluating or acquiring OSS as part of digital government projects. |
+Before we meet for our live workshop, take a few minutes to check your instincts against four quick procurement scenarios.
+
+* **Estimated Time:** 3–5 minutes
+* **Format:** 4 single-choice scenario questions with immediate check/resolve feedback
+
+### Question 1: Licensing Rights
+
+An agency discovers a useful software tool on GitHub. The repository is completely public, but contains no LICENSE file in its root directory. Can the agency legally incorporate this code into an agency digital service?
+
+[( )] (A) Yes, because public hosting implies public domain;
+[(X)] (B) No, without an explicit license, default copyright applies and grants zero reuse rights;
+[( )] (C) Yes, provided the agency credits the author.
+********************
+**Feedback Rationale:** Public visibility does not equal licensing rights. Without an explicit open-source license, default copyright laws apply, meaning the government has no legal right to use, modify, or redistribute the code.
+********************
+
+### Question 2: Total Lifecycle Costs
+
+An open-source solution is identified that meets 80% of an agency's core requirements. What financial costs must the procurement team anticipate?
+
+[( )] (A) Zero costs, because FOSS software is free;
+[( )] (B) Mandatory software license subscription fees after 90 days;
+[(X)] (C) Services costs for custom integration, cloud hosting, security monitoring, accessibility compliance, and ongoing maintenance.
+********************
+**Feedback Rationale:** FOSS eliminates upfront software licensing fees, but the operational costs of integration, infrastructure, security maintenance, and expert engineering support must be explicitly budgeted.
+********************
+
+### Question 3: Digital Public Goods Status
+
+True or False: If a software application is formally listed on the Digital Public Goods (DPG) Registry, it is guaranteed to meet federal cybersecurity compliance standards (such as FedRAMP or FISMA).
+
+[( )] True
+[(X)] False
+********************
+**Feedback Rationale:** DPG recognition confirms adherence to open standards, privacy, and public-benefit criteria, but does NOT establish that a product is secure, performant, or compliant with specific agency mission requirements.
+********************
+
+### Question 4: Federated vs. Bi-directional Attributes
+
+In a multi-vendor digital service project, Vendor A insists on maintaining a private Jira backlog, refuses to attend cross-vendor sprint demos, and conceals its Architecture Decision Records (ADRs) from Vendor B, claiming they are proprietary trade secrets. Under the Readiness Model, which attribute is compromised?
+
+[( )] (A) Upstream;
+[(X)] (B) Federated;
+[( )] (C) Exit-Ready;
+[( )] (D) Bi-directional Capability.
+********************
+**Feedback Rationale:** The Federated attribute specifically requires working in shared delivery environments without control-seeking behavior, utilizing shared backlogs, open ceremonies, visible ADRs, and cross-vendor working agreements. (In contrast, Bi-directional Capability governs inbound component scanning and outbound code release workflows).
+********************
+ 
+
+### Federal Acquisition & Lifecycle Practice (Post-Session Follow-Up)
+
+#### Downloadable Job Aids
+
+In our live session, we diagnosed proposal trade-offs and negotiated contract terms in a simulated environment. When you return to your agency, use these two job aids to structure your solicitations, conduct market research, and protect government code ownership across the procurement lifecycle. 
+
+**Asset 1: Policy & Rights Reference Sheet (FAR Part 27 & The SHARE IT Act)**
+
+* **What it is:** A concise regulatory desk guide mapping key federal statutory mandates and data-rights clauses for software acquisitions.  
+* **When to use it:** Use this during solicitation drafting, competitive range discussions, and legal reviews with agency counsel.  
+* **What’s inside:**  
+  * **The SHARE IT Act (P.L. 118-187) Breakdown:** Explains how to satisfy government-wide code-sharing obligations using authenticated inter-agency platforms (like Code.gov) without exposing sensitive agency data or violating security exemptions.  
+  * **FAR Part 27 & Clause 52.227-14 (Rights in Data—General):** Guidance on securing unlimited rights in custom deliverables and preventing contractors from asserting copyright in government-funded code without CO approval.  
+  * **Commercial vs. Custom FOSS:** Practical rules for distinguishing preexisting commercial open-source packages from custom agency modifications.
+
+>**👉 [Download: Policy & Rights Reference Sheet (.docx)](https://github.com/usds/ditap-curriculum-update/raw/refs/heads/kristenjernigan-opensource-updates/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Policy%20&%20Rights%20Reference%20Sheet_%20Data%20Rights,%20Code%20Sharing%20&%20Licensing.docx)**
+
+**Asset 2: FOSS Buyer Checklist & Bi-directional Release Guide**
+
+* **What it is:** A step-by-step verification checklist that translates open-source principles into enforceable procurement actions across four acquisition phases.  
+* **When to use it:** Keep this handy from initial market research all the way through post-award contract administration and transition.  
+* **What’s inside:**  
+  * **Phase 1: Market Research & Repository Evaluation:** How to verify OSI-approved licenses and audit community health using tools like OpenSSF Scorecard or Hipcheck.  
+  * **Phase 2: Inbound Dependency & Bi-Directional Screening:** Contractual requirements mandating automated Software Bill of Materials (SBOM) generation (CycloneDX/SPDX), CVE vulnerability screening, and safe outbound patch disclosures.  
+  * **Phase 3: Multi-Vendor Federated Delivery:** SOW guardrails requiring contractors to participate in shared agile backlogs, publish Architecture Decision Records (ADRs), and collaborate with adjacent vendors without proprietary fees.  
+  * **Phase 4: Exit-Readiness & Transition Verification:** Acceptance criteria mandating automated container build scripts and a tested 90-day transition drill to eliminate vendor lock-in.
+
+>**👉 [Download: FOSS Buyer Checklist & Release Guide (.docx)](https://github.com/usds/ditap-curriculum-update/raw/refs/heads/kristenjernigan-opensource-updates/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/FOSS%20Buyer%20Checklist%20&%20Bi-directional%20Release%20Guide.docx)**
+
+#### Post-Session Scenario Knowledge Check
+**Purpose & Context**  
+Please ensure you have completed the live 90-minute workshop before attempting this knowledge check. Use this informal check-in — no grades, no pressure — to test how you apply what we covered in the session before diving into the job aids below. This knowledge check evaluates your ability to apply federal open-source procurement policies and the Digital Public Services Firm Readiness Model to realistic contracting scenarios.
+
+Modern digital acquisitions rarely involve buying static software off a shelf—they require evaluating how vendors collaborate in multi-vendor environments, manage software supply chain risks, and safeguard government sovereignty. Rather than testing memorization of clause numbers, these questions assess your practical decision-making as an acquisition lead.
+
+**How to Complete This Knowledge Check**
+
+1. Analyze the Scenario: Read each contracting scenario carefully. Pay close attention to the specific factual evidence provided and the operational risks facing the agency.  
+2. Select the Best Acquisition Action: Choose the response that best protects government data rights, enforces vendor accountability, or aligns with statutory sharing mandates.  
+3. Review Immediate Feedback Rationales: After submitting each answer, read the detailed feedback rationale. These explanations break down why a particular path protects the agency and connect directly to the concepts you will apply throughout the course.  
+4. Retry If Needed: If you miss a question, review the feedback explanation and try again. This is a formative assessment designed to ensure you leave with actionable, legally sound acquisition strategies.
+
+### Question 1: Policy Application & Code Sharing Mandates
+
+**Scenario:**
+An agency funds the custom development of a case-management module handling sensitive citizen claims. Due to agency security rules, the Contracting Officer mandates that the source code be stored in a private internal GitLab repository accessible to other federal agencies upon request, rather than publishing it as a public open-source project on GitHub. A rejected competitor files an agency protest, alleging this violates the SHARE IT Act (P.L. 118-187) because all custom-developed government software must be released as public open source.
+
+**Question:**
+As the acquisition lead advising the Contracting Officer, how should you evaluate this protest?
+
+[( )] (A) Uphold the protest: The SHARE IT Act legally requires all federally funded custom software to be made publicly accessible on an open repository under an OSI-approved license.
+[(X)] (B) Deny the protest: The SHARE IT Act mandates government-wide code sharing and reuse across agencies, which is fully satisfied by secure inter-agency repositories, and contains explicit statutory exemptions for sensitive systems.
+[( )] (C) Uphold the protest, but request a waiver: Public open-source release is mandatory unless the agency head submits a formal national security waiver to OMB.
+[( )] (D) Deny the protest on jurisdictional grounds: The SHARE IT Act applies strictly to Department of Defense contracts governed by DFARS, not civilian agency systems.
+********************
+**Feedback Rationale:** The protest lacks merit. The SHARE IT Act (P.L. 118-187) and OMB M-16-21 establish requirements for government-wide sharing and reuse, not universal public release to the internet. Private inter-agency repositories fully satisfy the statutory requirement. Furthermore, the Act includes explicit statutory exemptions for sensitive systems, national security, and agency operational risk. Public open-source release remains a separate policy decision.
+********************
+
+### Question 2: Evaluating Vendor Claims & Exit-Readiness
+
+**Scenario:**
+During proposal evaluations for a digital modernization effort, Firm A submits a proposal emphasizing that its lead software engineer has over 500 commit credits to an upstream open-source database project. However, the technical evaluation panel discovers that Firm A's proposal contains no documentation for automated container deployment pipelines, build reproduction scripts, or data-export protocols for successor teams.
+
+**Question:**
+Using The Digital Public Services Firm Readiness Model v0.6, how should the evaluation team assess Firm A’s submission?
+
+[( )] (A) Award maximum technical points because 500+ upstream commit credits guarantee that the firm can transition the system to any successor team without friction.
+[(X)] (B) Identify a significant operational risk under the Exit-Ready attribute: high individual commit volume does not compensate for absent build reproduction scripts, deployment automation, or handoff documentation.
+[( )] (C) Disqualify Firm A immediately for a conflict of interest, because contributing agency-funded code to an upstream project violates FAR Part 27 data-rights rules.
+[( )] (D) Accept the proposal without modification, because open-source licenses legally obligate the upstream volunteer community to maintain and support the software if Firm A departs.
+********************
+**Feedback Rationale:** High developer commit counts demonstrate technical familiarity with a codebase, but they do NOT demonstrate that a firm is Exit-Ready. A firm can have elite coders and still leave the government completely locked in if they do not provide automated build scripts, container pipelines, and clear transition documentation. The agency remains at severe risk of vendor lock-in if another contractor or government team cannot assume operations within 90 days.
+********************
+
+### Question 3: Multi-Vendor Collaboration & Federated Delivery
+
+**Scenario:**
+On a major agency platform modernization, Prime Contractor X develops the core data architecture, while Subcontractor Y builds the citizen-facing portal. Prime Contractor X refuses to integrate Subcontractor Y’s APIs or share its Architecture Decision Records (ADRs) unless the government issues a $150,000 sole-source contract modification for a custom proprietary connector.
+
+**Question:**
+Under the Readiness Model, what delivery attribute did the agency fail to enforce in its solicitation, and how should it be structured in future contracts?
+
+[( )] (A) Bi-directional Capability: Solicitations must require contractors to publish all internal code under an Apache 2.0 open-source license.
+[( )] (B) Upstream: Solicitations must require Subcontractor Y to submit feature requests directly to Prime Contractor X's commercial parent organization.
+[(X)] (C) Federated: Solicitations must require contractors to work in shared backlogs, participate in joint agile ceremonies, maintain visible ADRs, and evaluate vendor performance on collective delivery pipeline velocity rather than siloed tasks.
+[( )] (D) COTS Licensing: Solicitations must prohibit multi-vendor teams on software projects governed by FAR Part 39.
+********************
+**Feedback Rationale:** The agency failed to contract for the Federated delivery attribute. In multi-vendor public digital services, contractors must not engage in control-seeking behavior or erect proprietary toll gates between system components. Solicitations should mandate participation in shared backlogs, open agile ceremonies, visible Architecture Decision Records (ADRs), and contract incentives tied to the collective success of the entire delivery pipeline.
+********************
+
+### Question 4: Upstream Vulnerability Disclosure & SOW Structuring
+
+**Scenario:**
+A contractor maintaining your agency’s public services portal identifies a critical Remote Code Execution (RCE) zero-day vulnerability in an underlying open-source library used by your application.
+
+**Question:**
+How should the Statement of Work (SOW) structure the contractor’s contractual obligation regarding upstream coordination?
+
+[( )] (A) Require the contractor to immediately commit the fix directly to the public GitHub repository without notifying maintainers.
+[( )] (B) Require the contractor to contractually guarantee that the upstream maintainers merge and release the patch within 5 business days of submission.
+[(X)] (C) Require the contractor to follow the upstream project's coordinated vulnerability disclosure policy (SECURITY.md), submit the patch via established confidential channels, and document the disposition of the submission.
+[( )] (D) Require the contractor to create a permanent private fork of the library and keep the security fix confidential within the agency to protect government intellectual property.
+********************
+**Feedback Rationale:** This tests both Bi-directional Capability (sanitized outbound security coordination) and Upstream stewardship. Open-source maintainers are independent third parties and cannot be bound by government contract SLAs; therefore, acceptance by maintainers cannot be an enforceable deliverable. Contracts must mandate proper submission through confidential security disclosure channels and documented disposition. Publicly posting unpatched zero-day vulnerabilities violates security best practices, while permanently maintaining a private fork creates severe long-term lifecycle maintenance debt.
+********************
+
+###  Optional Reference Library & Acquisition Toolkit
+
+####  Official Authorities & Statutory Policy Texts
+
+**Purpose:** Primary source legislative, executive, and regulatory references for acquisition leads, legal counsel, and Contracting Officers structuring solicitations or evaluating compliance requirements.  
+
+**1\. [The SHARE IT Act (Public Law 118-187)](https://www.congress.gov/118/plaws/publ187/PLAW-118publ187.pdf)**
+
+* **Official Citation:** Source Code Harmonization and Reuse in Information Technology (SHARE IT) Act (SHARE IT) Act of 2024 (P.L. 118-187)  
+* **What It Covers:** The federal statute mandating government-wide sharing and reuse of custom-developed software across federal agencies.  
+* **Key Provisions & Nuance:**  
+  * Inter-Agency Sharing vs. Public Release: Mandates that custom software developed with federal funds be shared across the federal enterprise. This statutory requirement is fully satisfied through internal, authenticated inter-agency repositories (e.g., private agency GitLab/GitHub instances accessible to other federal personnel upon request) and does not mandate universal, unvetted public release.  
+  * Statutory Exemptions: Contains explicit exceptions for sensitive business logic, national security, classified components, cybersecurity vulnerabilities, and operational agency risk.  
+* **When to Consult:** Review when drafting agency code-sharing policies, determining whether custom software must be cataloged for inter-agency reuse, or defending repository governance decisions against vendor protests.
+
+---
+
+**2\. [OMB Memorandum M-16-21](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m_16_21.pdf): Federal Source Code Policy**
+
+* **Official Citation:** Office of Management and Budget (OMB) Memorandum M-16-21, Federal Source Code Policy: Achieving Efficiency, Transparency, and Innovation through Reusable and Open Source Software  
+* **What It Covers:** The administrative foundation for federal custom software, establishing the requirement to secure sufficient data rights for government-wide reuse and maintain public source-code inventories.  
+* **Key Provisions & Nuance:**  
+  * Default to Reusability: Requires agencies to secure appropriate contract rights (under FAR Part 27\) so custom code can be shared across all federal agencies.  
+  * Machine-Readable Inventories (code.json): Mandates that agencies publish and maintain a machine-readable metadata schema listing custom-developed government software.  
+  * Open-Source Pilot: Established agency target percentages for releasing custom code under open-source licenses, requiring appropriate agency legal and security sanitization prior to public release.  
+* **When to Consult:** Review when setting up contract deliverables for agency software inventories, verifying metadata schemas, or establishing agency baseline policies for custom software releases.
+
+---
+
+**3\. [FAR Part 27](https://www.acquisition.gov/far/part-27) & [Clause 52.227-14](https://www.acquisition.gov/far/52.227-14) (Rights in Data—General)**
+
+* **Official Citation:** Federal Acquisition Regulation (FAR) Subpart 27.4 (Rights in Data and Copyrights), FAR 27.404-1 (Unlimited Rights Data), and FAR 52.227-14  
+* **What It Covers:** The governing data-rights framework for civilian federal acquisitions, defining the government’s legal rights to technical data and computer software produced under contract.  
+* **Key Provisions & Nuance:**  
+  * Unlimited Rights Baseline: Grants the government full rights to use, disclose, reproduce, prepare derivative works, distribute copies, and authorize others to do so for custom software first produced in the performance of a federal contract.  
+  * Separation of Government Rights from Public Open Source: Unlimited data rights belong strictly to the government; they do not automatically convert code into public open source. A separate administrative decision, security review, and license attachment are required to release software publicly.  
+  * RFO & Agency Class Deviations: Review whether your agency utilizes Revolutionizing FAR Overhaul (RFO) model text or specific agency supplements (e.g., DFARS 252.227-7014 for DoD acquisitions).  
+* **When to Consult:** Review when drafting Section I contract clauses, negotiating data-rights assertions, or preventing vendors from claiming proprietary ownership over custom-developed software funded by the taxpayer.
+
+---
+
+**4\. [Executive Order 14028](https://www.nist.gov/itl/executive-order-14028-improving-nations-cybersecurity) & [OMB Memorandum M-22-18](https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/09/M-22-18.pdf) (Software Supply Chain Security)**
+
+* **Official Citation:** Executive Order 14028, Improving the Nation’s Cybersecurity, and OMB Memorandum M-22-18, Enhancing the Security of the Software Supply Chain through Secure Software Development Practices  
+* **What It Covers:** Federal mandates requiring software producers and delivery vendors to attest to secure development practices and provide visibility into third-party dependencies.  
+* **Key Provisions & Nuance:**  
+  * Software Bill of Materials (SBOM): Establishes the requirement for machine-readable inventories detailing all third-party and open-source dependencies embedded in software delivered to the government.  
+  * NIST SP 800-218 Alignment: Requires vendors to align practices with the NIST Secure Software Development Framework (SSDF), covering vulnerability disclosure programs, automated testing, and supply chain integrity.  
+* **When to Consult:** Review when writing Statement of Work (SOW) requirements for automated CI/CD pipeline scans, artifact delivery schedules, or secure deployment attestations.
+
+#### Applied Frameworks, Economics & Practitioner Guides
+
+**Purpose:** This section gathers practitioner-developed maturity models, economic research, and technical evaluation guides to help acquisition teams move from legal theory to operational practice.  
+Use these optional resources to deepen your market research, understand the true lifecycle economics of open technology, structure enforceable technical acceptance criteria with your engineering partners, and evaluate whether bidding firms possess the delivery discipline required to prevent vendor lock-in.
+
+**1\. [CISA Guidance: Open Source Software Security Principles and Practices](https://www.cisa.gov/resources-tools/resources/open-source-software-security-principles-and-practices) (July 2026)**
+
+* **What It Covers**: An official advisory published by the Cybersecurity and Infrastructure Security Agency (CISA) outlining federal recommendations for managing software supply chain risks across the use, contribution, and publication of open-source software.  
+* **Acquisition Application**: Use this document when collaborating with your agency Chief Information Officer (OCIO) or cybersecurity team to define measurable technical acceptance criteria, SBOM deliverables, and vulnerability disclosure standards in solicitations.  
+* **Key Frameworks Inside**:  
+  * The C4 Framework (Appendix A): A structured risk-evaluation method that assesses software trustworthiness across four categories \- Codebase, Community, Conduct, and Configuration. It guides buyers to assess how software was built rather than attempting to verify the identities of decentralized maintainers.  
+  * Repository Governance Artifacts: Practical standards for mandatory files, including SECURITY.md (vulnerability disclosure policies), permissive licensing declarations, and machine-readable Software Bills of Materials (SBOMs).  
+  * Open-Source Artificial Intelligence Systems: Essential risk considerations for evaluating AI models, mandating that agencies treat any AI system without full access to its training data and training pipeline as proprietary software with incomplete provenance.
+
+---
+
+**2\. [The Digital Public Services Firm Readiness Model v0.6](https://raw.githubusercontent.com/usds/ditap-curriculum-update/kristenjernigan-opensource-updates/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Readiness%20Model%20v0.6%20%20(Working%20Draft%20for%20Feedback).pdf)**
+
+* **What It Covers**: A practitioner-developed educational framework designed to evaluate the operational maturity and stewardship practices of digital service delivery teams (both external contractors and in-house agency digital units).  
+* **Acquisition Application**: Draw from the model's evidence prompts to draft targeted market research questions, structure multi-vendor collaboration clauses, and mandate verifiable knowledge-transfer milestones in Statements of Work.  
+* **Key Frameworks Inside:**  
+  * The Four Core Dimensions: Evaluates organizational delivery practices across Governance & Stewardship, Network & Ecosystem, Positive-Sum / Regenerative Economics, and Technical Architecture.  
+  * Five Progressive Maturity Levels: Outlines delivery capability progression from Level 0 (Ad Hoc/Informal) through Level 4 (Strategic Ecosystem Partner).  
+  * Exit-Readiness & Transition: Practical criteria ensuring that system architectures, deployment automation, and operational documentation can be transferred to a successor contractor within 90 days without operational disruption.
+
+
+---
+
+3\. **[Open Source is Four Kinds of Economic Goods](https://dri.es/open-source-is-four-kinds-of-economic-goods) (Dries Buytaert)**
+
+* **What It Covers:** An economic analysis by Drupal founder Dries Buytaert dissecting why treating open-source ecosystems as a single generic "commons" obscures who pays for maintenance and who controls access.  
+* **Acquisition Application:** Explains why federal acquisitions cannot assume "free" software has zero lifecycle cost, helping buyers justify explicit budget line items for hosting, custom integration, security maintenance, and dedicated vendor support.  
+* **Key Frameworks Inside:**  
+  * The Economic Goods Matrix: Categorizes open-source components by excludability (controlling access) and rivalry (depletion through use):  
+    * Public Goods (Source Code): Non-rival and non-excludable; freely available for anyone to run, study, modify, and redistribute.  
+    * Private Goods (Support & Consulting): Rival and excludable; dedicated engineering hours, SLA-backed support, and custom cloud hosting.  
+    * Toll Goods (Registries & Marketplaces): Excludable and non-rival (up to congestion); project-operated package registries, certified partner listings, and update data feeds.  
+    * Common-Pool Resources (Commercial Opportunities): Rival and non-excludable; the finite pool of contracts sustained by the project's collective reputation.  
+  * The Golden Funding Rule: Demonstrates that revenue generated from excludable goods must fund the rival sustainment costs, while the code remains an open public good.
+
+---
+
+4\. **[The 60-Second Procurement Test](https://dri.es/the-60-second-procurement-test) (Dries Buytaert)**
+
+* **What It Covers:** A procurement proposal advocating that open-source project ecosystems publish standardized, third-party contribution records to help buyers verify vendor claims in about one minute.  
+* **Acquisition Application:** Serves as a quick market research sanity check during vendor discovery to assess whether bidding firms have genuine community standing and experience in the specific modules being procured.  
+* **Key Frameworks Inside:**  
+  * Three Core Procurement Questions: Enables buyers to verify: (1) Does this vendor contribute at all? (2) How much do they contribute compared to competitors? and (3) Do they work on the specific components relevant to our contract?  
+  * Makers vs. Takers: Differentiates firms that actively sustain upstream public digital infrastructure from those that extract commercial value without contributing back.  
+  * Weighted Project Contribution Records: Uses official project credit systems (such as Drupal.org's organizational credit history) rather than self-reported vendor marketing.
+
 
 
 
