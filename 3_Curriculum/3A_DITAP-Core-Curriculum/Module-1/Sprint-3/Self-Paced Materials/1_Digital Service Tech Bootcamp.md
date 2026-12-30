@@ -506,7 +506,7 @@ Accessibility isn’t just a compliance requirement; it’s a core part of deliv
 ### Connecting to the Acquisition Lifecycle
 Federal buyers do not simply acquire code—they acquire the capability to operate, improve, and sustain a public service over time. 
 
-**In our live class session, Open Source in Practice: Making Evidence-based Acquisition Decisions, you will evaluate competing vendor proposals using The Digital Public Services Firm Readiness Model v0.6, probe delivery risks and lock-in traps during competitive negotiations, and structure enforceable solicitations under FAR Part 27 to protect government code ownership from Day 1.**
+**In our live class session, Open Source in Practice: Making Evidence-based Acquisition Decisions, you will evaluate competing vendor proposals using The Digital Public Services Firm Readiness Model, probe delivery risks and lock-in traps during competitive negotiations, and structure enforceable solicitations under FAR Part 27 to protect government code ownership from Day 1.**
 
 ### Open Source in Practice 
 
@@ -525,15 +525,15 @@ Free and Open Source Software (FOSS) is defined by legal rights granted through 
 
 Both permissive and copyleft licenses are legitimate FOSS licenses. Understanding this distinction is essential when determining whether contractor customizations will be combined with proprietary agency systems or released back to the public commons.
 
-**The Delivery Bridge & The Readiness Model Quad:**  
+**The Delivery Bridge & The Readiness Model:**  
 
 When procuring digital services built on open technologies, the government rarely interfaces with decentralized open-source developer communities directly. Instead, a delivery team (either an external contractor or an internal agency digital unit) acts as a bridge connecting public mission needs, agency accountability, and upstream software ecosystems.
 
 #### The Digital Public Services Firm Readiness Model 
 
-To evaluate whether a delivery firm possesses the operational discipline to steward public technology, we utilize **The Digital Public Services Firm Readiness Model v0.6.**
+To evaluate whether a delivery firm possesses the operational discipline to steward public technology, we utilize **The Digital Public Services Firm Readiness Model.**
 
-> Framework Disclaimer: The Readiness Model v0.6 is a working educational framework for examining delivery practices and evidence. Its readiness levels are not federal vendor ratings or compliance scores. Contracting officers must tailor requirements and evaluation factors to specific acquisitions under applicable FAR authorities. 
+> Framework Disclaimer: The Readiness Model is a working educational framework for examining delivery practices and evidence. Its readiness levels are not federal vendor ratings or compliance scores. Contracting officers must tailor requirements and evaluation factors to specific acquisitions under applicable FAR authorities. 
 
 
  
@@ -682,7 +682,7 @@ As the acquisition lead advising the Contracting Officer, how should you evaluat
 During proposal evaluations for a digital modernization effort, Firm A submits a proposal emphasizing that its lead software engineer has over 500 commit credits to an upstream open-source database project. However, the technical evaluation panel discovers that Firm A's proposal contains no documentation for automated container deployment pipelines, build reproduction scripts, or data-export protocols for successor teams.
 
 **Question:**
-Using The Digital Public Services Firm Readiness Model v0.6, how should the evaluation team assess Firm A’s submission?
+Using The Digital Public Services Firm Readiness Model, how should the evaluation team assess Firm A’s submission?
 
 [( )] (A) Award maximum technical points because 500+ upstream commit credits guarantee that the firm can transition the system to any successor team without friction.
 [(X)] (B) Identify a significant operational risk under the Exit-Ready attribute: high individual commit volume does not compensate for absent build reproduction scripts, deployment automation, or handoff documentation.
@@ -790,7 +790,7 @@ Use these optional resources to deepen your market research, understand the true
 
 ---
 
-**2\. [The Digital Public Services Firm Readiness Model v0.6](https://raw.githubusercontent.com/usds/ditap-curriculum-update/kristenjernigan-opensource-updates/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Readiness%20Model%20v0.6%20%20(Working%20Draft%20for%20Feedback).pdf)**
+**2\. [The Digital Public Services Firm Readiness Model](https://raw.githubusercontent.com/usds/ditap-curriculum-update/kristenjernigan-opensource-updates/3_Curriculum/3A_DITAP-Core-Curriculum/Module-1/Media/Readiness%20Model%20v0.6%20%20(Working%20Draft%20for%20Feedback).pdf)**
 
 * **What It Covers**: A practitioner-developed educational framework designed to evaluate the operational maturity and stewardship practices of digital service delivery teams (both external contractors and in-house agency digital units).  
 * **Acquisition Application**: Draw from the model's evidence prompts to draft targeted market research questions, structure multi-vendor collaboration clauses, and mandate verifiable knowledge-transfer milestones in Statements of Work.  
